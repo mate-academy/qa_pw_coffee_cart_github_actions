@@ -1,5 +1,4 @@
-FROM node:26-slim
-
+FROM node:22-slim
 WORKDIR /
 
 COPY package.json package-lock.json ./
